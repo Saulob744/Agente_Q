@@ -1,0 +1,6 @@
+playwright>=1.48.0
+requests>=2.32.0
+psutil>=6.0.0
+python-dotenv>=1.0.1
+beautifulsoup4>=4.12.3
+pypdf>=5.0.0
